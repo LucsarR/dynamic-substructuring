@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+src/*.egg-info/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Data & Outputs
+data/processed/*
+!data/processed/.gitkeep
+*.npz
+*.mat
+*.vtk
+results/
+figures/*.pdf
+
+# OS & IDE files
+.DS_Store
+ThumbsUp.db
+.vscode/
+.idea/
